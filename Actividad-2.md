@@ -28,7 +28,9 @@ Definimos unas constantes para así hacer más fácil la codificación además d
 ![escribir](https://user-images.githubusercontent.com/53823068/65629603-a146a100-dfa1-11e9-8b60-ce76c3d261f8.png)
 
 ### LCD_Comando
+![comando](https://user-images.githubusercontent.com/53823068/65629775-03070b00-dfa2-11e9-9668-5b03e24efb8b.png)
 
+### PIC_Configuracion_Inicial
 ### firmware/
 En la carpeta firmware/ deben colocarse los archivos relevantes del código que debe ejecutarse en el microcontrolador. Si el IDE utilizado para el desarrollo del firmware genera un árbol de carpetas asociadas al proyecto, incluya todos los directorios necesarios. Procure solo incluir los archivos y directorios necesarios para compilar correctamente el firmware y no incluya los archivos intermedios que se generan durante la compilación. 
 #### Caso MPLAB
