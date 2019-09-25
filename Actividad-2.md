@@ -9,6 +9,7 @@ Realizamos las especificaciones que nos indicaba el fabricante para poder config
 El fabricante nos da información que nos facilito bastante la configuración en la cual pudimos ver como mandar comandos y caracteres que este se indica con RS. Los comandos para leer y escribir entres otras funciones que se nos indica en el material 
 ![module_intruction_code](https://user-images.githubusercontent.com/53823068/65625784-81f84580-df9a-11e9-871c-b023b27f67d4.png)
 Podemos ver como con un diagrama de flujo se nos indica que comandos se tienen que mandar para que se muestre un mensaje en la pantalla.
+![8_bits](https://user-images.githubusercontent.com/53823068/65627389-46ab4600-df9d-11e9-93ff-264ee9e60d3e.png)
 
 
 ### firmware/
