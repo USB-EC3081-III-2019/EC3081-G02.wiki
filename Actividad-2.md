@@ -15,6 +15,9 @@ Podemos ver como con un diagrama de flujo se nos indica que comandos se tienen q
 ![8_bits](https://user-images.githubusercontent.com/53823068/65627389-46ab4600-df9d-11e9-93ff-264ee9e60d3e.png)
 
 
+lo que se traduce a nuestro código como 
+![conf_led](https://user-images.githubusercontent.com/53823068/65627992-86266200-df9e-11e9-8984-8e183ad6bd58.png)
+
 ### firmware/
 En la carpeta firmware/ deben colocarse los archivos relevantes del código que debe ejecutarse en el microcontrolador. Si el IDE utilizado para el desarrollo del firmware genera un árbol de carpetas asociadas al proyecto, incluya todos los directorios necesarios. Procure solo incluir los archivos y directorios necesarios para compilar correctamente el firmware y no incluya los archivos intermedios que se generan durante la compilación. 
 #### Caso MPLAB
