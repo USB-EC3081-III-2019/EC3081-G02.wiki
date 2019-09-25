@@ -20,6 +20,7 @@ lo que se traduce a nuestro código como
 
 Claro que otros aspectos debemos declarar varias funciones que nos permita ver el mensaje en pantalla además de todas las configuraciones que debe tener previamente el PIC como por ejemplo el oscilador de 4MHz.
 
+![conf_pic01](https://user-images.githubusercontent.com/53823068/65629167-e28a8100-dfa0-11e9-9faa-93c128217bac.png)
 
 ### firmware/
 En la carpeta firmware/ deben colocarse los archivos relevantes del código que debe ejecutarse en el microcontrolador. Si el IDE utilizado para el desarrollo del firmware genera un árbol de carpetas asociadas al proyecto, incluya todos los directorios necesarios. Procure solo incluir los archivos y directorios necesarios para compilar correctamente el firmware y no incluya los archivos intermedios que se generan durante la compilación. 
