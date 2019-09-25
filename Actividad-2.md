@@ -1,4 +1,4 @@
-# <Configuración de la LCD>
+# Configuración de la LCD
 Realizamos las especificaciones que nos indicaba el fabricante para poder configurar la LCD para mostrar un mensaje en nuestro caso el mensaje fue hola 
 ## Integrantes del equipo
 * 14-05775 Enmanuel Gerardo Alfonzo Angulo
