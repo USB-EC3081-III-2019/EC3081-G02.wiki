@@ -23,7 +23,7 @@ Claro que otros aspectos debemos declarar varias funciones que nos permita ver e
 ![conf_pic01](https://user-images.githubusercontent.com/53823068/65629167-e28a8100-dfa0-11e9-9faa-93c128217bac.png)
 
 Definimos unas constantes para así hacer más fácil la codificación además de ser mejor para futuras modificaciones.
-
+## Funciones 
 ### LCD_Escribir
 ![escribir](https://user-images.githubusercontent.com/53823068/65629603-a146a100-dfa1-11e9-8b60-ce76c3d261f8.png)
 
