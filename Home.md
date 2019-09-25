@@ -7,6 +7,7 @@ Realizamos las especificaciones que nos indicaba el fabricante para poder config
 ## Estructura del repositorio
 ### Material de apoyo 
 El fabricante nos da información que nos facilito bastante la configuración en la cual pudimos ver como mandar comandos y caracteres que este se indica con RS. Los comandos para leer y escribir entres otras funciones que se nos indica en el material 
+https://github.com/USB-EC3081-III-2019/EC3081-G02/issues/1#issue-498429833
 
 ### firmware/
 En la carpeta firmware/ deben colocarse los archivos relevantes del código que debe ejecutarse en el microcontrolador. Si el IDE utilizado para el desarrollo del firmware genera un árbol de carpetas asociadas al proyecto, incluya todos los directorios necesarios. Procure solo incluir los archivos y directorios necesarios para compilar correctamente el firmware y no incluya los archivos intermedios que se generan durante la compilación. 
