@@ -1,3 +1,22 @@
+# PIR_HC S501
+## Principios de funcionamiento:
+La radiación infrarroja:
+Todos los seres vivos e incluso los objetos, emiten radiación electromagnética infrarroja, debido a la
+temperatura a la que se encuentran. A mayor temperatura, la radiación aumenta. Esta característica ha
+dado lugar al diseño de sensores de infrarrojo pasivos, en una longitud de onda alrededor de los 9.4
+micrones, los cuales permiten la detección de movimiento, típicamente de seres humanos ó animales.
+Estos sensores son conocidos como PIR, y toman su nombre de ‘Pyroelectric Infrared’ ó ‘Passive
+Infrared’. 
+
+El lente de Fresnel:
+
+El lente de Fresnel es un encapsulado semiesférico hecho de polietileno de alta densidad cuyo objetivo
+es permitir el paso de la radiación infrarroja en el rango de los 8 y 14 micrones. El lente detecta
+radiación en un ángulo con apertura de 110° y, adicionalmente, concentra la energía en la superficie de
+detección del sensor PIR, permitiendo una mayor sensibilidad del dispositivo. 
+## Codigo
+
+```c
 #include <xc.h>
 
 #pragma config FOSC = XT        // Oscillator Selection bits (XT oscillator)
@@ -32,3 +51,7 @@ while(1) //ACÁ INICIA EL BUCLE
         }
     }
 }
+
+```
+
+
