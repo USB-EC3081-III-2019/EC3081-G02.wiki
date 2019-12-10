@@ -1,8 +1,8 @@
 El proyecto de curso, constituía en la realización de un invernadero autónomo, el cuál fue distribuido en tres (3) partes las cuales consistían en:
 
-*** Riego (Grupo #1)**
-*** Irradiación (Grupo #2)**
-*** Temperatura (Grupo #3)**
+**a.Riego (Grupo #1)**
+**b.Irradiación (Grupo #2)**
+**c.Temperatura (Grupo #3)**
  
 Siendo nuestro grupo el Nro.3, la parte del proyecto que se debe realizar es el control automático y manual de la luz incidente dentro del invernadero, siendo la misma clasificada como:
 **1. Natural**
