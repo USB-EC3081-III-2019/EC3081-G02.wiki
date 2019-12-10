@@ -1,3 +1,8 @@
+# Codigo PWM
+Para este codígo utilizamos una Interruption por Desbordamiento del PR2, Debido que al generar el codígo por el modulo de CCP no generaba la frecuencia de trabajo del servo lo que nos generaba un comportamiento erróneo del mismo. 
+
+
+```c
 #include <stdio.h>
 #include <stdlib.h>
 #include <xc.h>
@@ -77,3 +82,7 @@ void main() {
     }
 
 }
+
+```
+
+
