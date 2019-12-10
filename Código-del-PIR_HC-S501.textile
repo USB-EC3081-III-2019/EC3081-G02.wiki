@@ -1,5 +1,5 @@
 # PIR_HC S501
-## Principios de funcionamiento:
+Principios de funcionamiento:
 La radiación infrarroja:
 Todos los seres vivos e incluso los objetos, emiten radiación electromagnética infrarroja, debido a la
 temperatura a la que se encuentran. A mayor temperatura, la radiación aumenta. Esta característica ha
